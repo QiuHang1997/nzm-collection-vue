@@ -1,0 +1,24 @@
+{
+  "name": "nzm-collection-vue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NZM 收藏进度",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "vue": "3.5.32"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.6",
+    "vite": "8.0.9"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
